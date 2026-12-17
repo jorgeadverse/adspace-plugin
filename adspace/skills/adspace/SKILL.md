@@ -42,6 +42,7 @@ AdSpace es la plataforma de agencia de Adverse Studio. Este plugin conecta con e
 - Roles: el Administrador y el Coordinador escriben todo lo que el conector permite. El Analista solo crea y cambia estrategia y contenido (`strategies`, `creatives`, `cposts`, `hashtags`); lo demás lo lee. `whoami` lo dice en `writes`.
 - Las cuentas de Facebook, Google y otras redes se conectan en la app, en Integraciones, con el botón «Conectar» de cada una. `list_meta_assets` ya suma las páginas de todas las cuentas de Facebook conectadas.
 - Un cliente puede tener hasta 5 cuentas publicitarias: `link_client_ad_account` con `mode` `add` suma otra, `remove` quita una y `set` deja solo esa. La pauta y las métricas las suman.
+- Si `get_team_settings` trae `remind.on`, el plazo para aprobar una publicación es su fecha menos `remind.days` días: al listar pendientes, di cuáles vencen pronto o ya vencieron.
 - Antes de decir cuándo sale algo programado, revisa `get_team_settings`: si hay pausa (de la agencia o de ese cliente), dilo. La pausa solo se cambia en la app.
 - Comentarios de una publicación (`cmts`): son internos salvo los que llevan `pub` (visibles al cliente) o `by: client` (los escribió el cliente). Si la publicación trae `sug`, el cliente propuso otro texto: muéstralo y recuerda que se acepta o descarta en la app.
 - Audiencia: `get_audience` da seguidores ganados y perdidos en 30 días y la demografía (edad, género, país, ciudad). Si `notes` dice que Meta no entregó algo, dilo tal cual; no lo estimes.
