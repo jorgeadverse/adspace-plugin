@@ -1,6 +1,6 @@
 {
   "name": "adspace",
   "description": "Maneja AdSpace (la plataforma de agencia de Adverse Studio) desde Claude: clientes y manual de marca, estrategia, estudio creativo, campañas, publicaciones, presupuestos, métricas, pauta, SEO y comercial.",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "author": { "name": "Adverse Studio" }
 }
