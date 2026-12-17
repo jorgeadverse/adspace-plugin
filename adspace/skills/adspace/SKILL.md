@@ -54,6 +54,7 @@ AdSpace es la plataforma de agencia de Adverse Studio. Este plugin conecta con e
 - Bandeja: si un compañero ya está escribiendo la respuesta a un comentario, la app avisa antes de publicar otra.
 - Repetir una campaña en otras fechas (copiando sus publicaciones a la misma distancia del inicio) se hace en la app, en Campañas → «Repetir». Desde aquí se puede lograr lo mismo creando la campaña y cada publicación como borrador con `create_record`.
 - Si cambias el texto o la imagen de una publicación que ya estaba aprobada, vuelve sola a aprobación (al cliente si él la había aprobado; si no, al equipo). `update_record` lo avisa en `note`: díselo al usuario.
+- Recordatorio por correo al cliente con aprobaciones pendientes: se activa por cliente en la app (Portal → Resumen por correo). Desde aquí no se envían correos.
 - Audiencia: `get_audience` da seguidores ganados y perdidos en 30 días y la demografía (edad, género, país, ciudad). Si `notes` dice que Meta no entregó algo, dilo tal cual; no lo estimes.
 - Varias publicaciones de un golpe: un `create_record` por publicación en `cposts` (quedan como borrador). Ponles `tag` (venta, edu, marca, comu, entre, otro) para que el informe muestre la mezcla de contenido, y `over` con el texto de cada red cuando convenga una versión distinta (respeta el límite de cada red).
 - Comentarios internos del equipo: campo `cmts` de la publicación. Para agregar uno, lee la publicación con `get_record` y manda con `update_record` la lista completa con el nuevo al final. El cliente no los ve.
