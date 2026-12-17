@@ -1,0 +1,11 @@
+{
+  "name": "adverse-studio",
+  "owner": { "name": "Adverse Studio" },
+  "plugins": [
+    {
+      "name": "adspace",
+      "source": "./adspace",
+      "description": "Maneja AdSpace (la plataforma de agencia de Adverse Studio) desde Claude: clientes, campañas, publicaciones, tareas, metas y reportería."
+    }
+  ]
+}

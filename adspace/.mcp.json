@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "adspace": {
+      "type": "http",
+      "url": "https://marketing.adversestudio.com/api/mcp.php"
+    }
+  }
+}
