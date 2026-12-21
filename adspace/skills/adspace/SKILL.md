@@ -19,7 +19,7 @@ AdSpace es la plataforma de agencia de Adverse Studio. Este plugin conecta con e
 | Pedido | Cómo |
 |---|---|
 | Dar de alta un cliente | `create_client`, luego `set_brand_manual`. Para sus redes: `list_meta_assets`, `connect_client_pages`, `link_client_ad_account` y `link_client_whatsapp`. |
-| Manual de marca | Lee el actual con `get_record` de `brands`. Escribe con `set_brand_manual`: voz, audiencia, valores, colores, fuentes y las secciones `context`, `tone`, `messages`, `cta`, `contact`, `commercial`, `visual`. Solo cambia lo que mandes. |
+| Manual de marca | Lee el actual con `get_record` de `brands`. Escribe con `set_brand_manual`: voz, audiencia, valores, colores, fuentes y las secciones `context`, `tone`, `messages`, `cta`, `contact`, `commercial`, `visual`. Solo cambia lo que mandes. La voz y las fuentes son texto libre: pon el nombre real que diga el manual del cliente (por ejemplo `fonts.title` «DM Serif Display»), sin sustituirlo por uno parecido. `colors.extra` lleva hasta 8 colores más con su nombre (`name`, `hex`) y reemplaza la lista completa; en `get_record` salen en `pal`. El logo se sube en la app. |
 | Estrategia | Lee manual, `get_metrics`, `competitors` y metas (`kgoals`). Redacta en texto plano y guarda con `create_record` en `strategies`. |
 | Estudio creativo | Redacta textos, guiones o conceptos según el manual y guarda en `creatives` (`kind`: copy, guion, concepto, brief o idea). Si es una publicación, guárdala además en `cposts` (borrador o programada). |
 | Competidores | `lookup_instagram_profile` para cifras públicas y guarda en `competitors`. |
