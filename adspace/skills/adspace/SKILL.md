@@ -18,7 +18,7 @@ AdSpace es la plataforma de agencia de Adverse Studio. Este plugin conecta con e
 
 | Pedido | Cómo |
 |---|---|
-| Dar de alta un cliente | `create_client`, luego `set_brand_manual`. Para sus redes: `list_meta_assets`, `connect_client_pages` y `link_client_ad_account`. |
+| Dar de alta un cliente | `create_client`, luego `set_brand_manual`. Para sus redes: `list_meta_assets`, `connect_client_pages`, `link_client_ad_account` y `link_client_whatsapp`. |
 | Manual de marca | Lee el actual con `get_record` de `brands`. Escribe con `set_brand_manual`: voz, audiencia, valores, colores, fuentes y las secciones `context`, `tone`, `messages`, `cta`, `contact`, `commercial`, `visual`. Solo cambia lo que mandes. |
 | Estrategia | Lee manual, `get_metrics`, `competitors` y metas (`kgoals`). Redacta en texto plano y guarda con `create_record` en `strategies`. |
 | Estudio creativo | Redacta textos, guiones o conceptos según el manual y guarda en `creatives` (`kind`: copy, guion, concepto, brief o idea). Si es una publicación, guárdala además en `cposts` (borrador o programada). |
@@ -62,6 +62,7 @@ AdSpace es la plataforma de agencia de Adverse Studio. Este plugin conecta con e
 - Roles: el Administrador y el Coordinador escriben todo lo que el conector permite. El Analista crea, cambia, borra, programa y publica estrategia y contenido (`strategies`, `creatives`, `cposts`, `hashtags`, `ideas`, `media`); lo demás lo lee. Responder comentarios, pausar, el portal y guardar conexiones son del Administrador y el Coordinador; quitar o apagar una conexión, DataForSEO, la clave de IA, los usuarios y los ajustes del equipo son solo del Administrador. `whoami` lo dice en `writes`.
 - El permiso de Facebook, Google y otras redes se da en la app, en Integraciones, con el botón «Conectar» de cada una. `list_meta_assets` ya suma las páginas de todas las cuentas de Facebook conectadas.
 - `get_connection_status` con `service: "networks"` incluye TikTok Ads (`ttads`): si está conectado, cuántas cuentas publicitarias autorizó y el gasto, las impresiones y los clics de 30 días de la primera cuenta. Es solo lectura; el conector no crea ni cambia campañas.
+- WhatsApp Business: `list_meta_assets` trae `whatsapp_accounts` (cuenta, números y cliente asignado; solo Administrador). `link_client_whatsapp` asigna una cuenta a un cliente (`mode` `set`) o la suelta (`remove`). Es solo lectura: no envía mensajes. En la app está en «Conexiones» de cada cliente y en Integraciones.
 - Un cliente puede tener hasta 5 cuentas publicitarias: `link_client_ad_account` con `mode` `add` suma otra, `remove` quita una y `set` deja solo esa. La pauta y las métricas las suman.
 - Si `get_team_settings` trae `remind.on`, el plazo para aprobar una publicación es su fecha menos `remind.days` días: al listar pendientes, di cuáles vencen pronto o ya vencieron.
 - Antes de decir cuándo sale algo programado, revisa `get_team_settings`: si hay pausa (de la agencia o de ese cliente), dilo. La pausa se cambia con `set_publishing_pause` (reemplaza la actual; vacío la quita).
