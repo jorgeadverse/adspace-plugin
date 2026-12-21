@@ -40,6 +40,7 @@ AdSpace es la plataforma de agencia de Adverse Studio. Este plugin conecta con e
 | CRM: secuencias | `crm_manage_sequence`: `save`, `toggle`, `delete`, `enroll` (id de la secuencia + `contactId`) y `unenroll` (id de la inscripción). Cada paso deja una tarea con el mensaje sugerido en `draft`; nada se envía solo. |
 | CRM: cotizaciones | Crea o edita en `quotes` (con `contactId`, `dealId`, `win`, `bill`). `crm_manage_quote` › `share` devuelve el enlace público para firmar y aceptar; `unshare` lo apaga; `reopen` quita la firma; `save_settings` cambia los datos de pago. `crm_get_quote_settings` los lee. |
 | CRM: agenda | `crm_get_agenda` lee reuniones y enlaces de reserva (`view: "external"` lee el calendario externo de la persona). `crm_manage_meeting` crea, mueve, marca o borra reuniones. `crm_manage_booking_link` crea, cambia, apaga o borra enlaces de reserva y devuelve su dirección pública. `crm_calendar_sync` conecta el calendario externo de la persona y da la dirección para suscribirse. |
+| CRM: vistas del equipo | `crm_get_views` lee las vistas guardadas compartidas de Contactos, Empresas y Negocios (búsqueda, filtros y filtro avanzado con grupos «y» / «o»). `crm_manage_view` crea, cambia o borra una; aparece como pestaña «Equipo» en el CRM de todos. No traen registros: aplica sus condiciones sobre `list_records`. Forma en `platform_guide` › `crm_views`. |
 
 ## Reglas
 
